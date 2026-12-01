@@ -1,6 +1,10 @@
-# [Matnalinc-dotcom](https://github.com/Matnalinc-dotcom)
-# Key Clustering
+---
+title: Key-Clustering
+---
 
+# [Matnalinc-dotcom](https://github.com/Matnalinc-dotcom)
+
+# Key Clustering
 
 ## นิยามตาม [CISSP Glossary](https://www.isc2.org/certifications/cissp/cissp-student-glossary)
 
